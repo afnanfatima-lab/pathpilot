@@ -1,0 +1,39 @@
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Frontend dependencies
+node_modules/
+dist/
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Personal resume sample
+backend/sample_resume.pdf
+
+# Training datasets
+backend/datasets/
+backend/gap_contradictions.csv
+
+# Unused model backups and duplicates
+backend/models/pathpilot_skill_match_model copy.joblib
+backend/models/pathpilot_skill_match_model_backup.joblib
+backend/models/pathpilot_skill_match_model.joblib
+backend/models/pathpilot_compatibility_models.joblib

@@ -1,0 +1,26 @@
+
+# Backend framework
+fastapi==0.162.0
+uvicorn[standard]==0.54.0
+python-multipart==0.0.32
+
+# Environment configuration
+python-dotenv==1.2.4
+
+# Google Gemini AI
+google-genai==3.0.0
+
+# Machine Learning
+numpy==2.5.4
+pandas==3.1.0
+scikit-learn==1.9.1
+joblib==1.6.0
+
+# Semantic skill extraction and matching
+gliner==0.2.29
+sentence-transformers==6.2.0
+
+# PDF processing and OCR
+PyMuPDF==2.0
+pytesseract==0.3.13
+Pillow==13.0.0
