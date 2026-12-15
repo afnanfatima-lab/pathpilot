@@ -211,7 +211,7 @@ Pretrained semantic models may be downloaded automatically when required.
 ![Interview Preparation](screenshots/interview-preparation.png)
 
 ### Answer Evaluaton
-![Answer Evaluation](screenshots/ianswer-evaluation.png)
+![Answer Evaluation](screenshots/answer-evaluation.png)
 
 ## Project Information
 
